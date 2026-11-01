@@ -1,0 +1,1 @@
+[Исходники](https://github.com/p01ntov/CS2CameraStudio) · [Скачать приложение](https://github.com/p01ntov/CS2CameraStudio/releases/tag/v0.1.15) · [Сообщить о проблеме](https://github.com/p01ntov/CS2CameraStudio/issues)
